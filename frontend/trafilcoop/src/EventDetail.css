@@ -1,0 +1,265 @@
+/* ==========================================================================
+   PAGE LAYOUT
+   ========================================================================== */
+
+   .event-detail-page {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+        "Roboto", sans-serif;
+    padding-bottom: 2rem;
+}
+
+
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1.2rem;
+    border-radius: 999px;
+    border: none;
+    background: #f4f5f7;
+    color: #111827;
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    background: #dcfce7;
+}
+
+.back-icon {
+    font-size: 1.1rem;
+}
+
+.event-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.event-subtitle {
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+
+/* ==========================================================================
+   EVENT TYPE CHIP (BASE + VARIANTI)
+   ========================================================================== */
+
+.event-type-chip {
+    padding: 0.25rem 1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Colori per tipo evento */
+.event-type-chip-ObjectEvent {
+    background: #e5f3ff;
+    color: #0052cc;
+}
+
+.event-type-chip-AggregationEvent {
+    background: #fed7aa;
+    color: #b45309;
+}
+
+.event-type-chip-TransformationEvent {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+
+/* ==========================================================================
+   EVENT CARD
+   ========================================================================== */
+
+.event-card {
+    border-radius: 16px;
+    border: 1px solid #edf1f7;
+    background: #fff;
+    overflow: hidden;
+    margin-bottom: 1.1rem;
+}
+
+.event-card .card-header {
+    background: #f0fdf4;
+    border-bottom: 1px solid #edf1f7;
+}
+
+
+/* ==========================================================================
+   INFO TABLE
+   ========================================================================== */
+
+.event-info-table {
+    width: 100%;
+    table-layout: fixed;
+    margin-bottom: 0;
+}
+
+.event-info-table td {
+    padding: 0.7rem 1rem;
+    vertical-align: middle;
+    max-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.event-info-table td:first-child {
+    color: #a1aec3;
+    font-size: 0.9rem;
+}
+
+.event-info-table td:last-child {
+    text-align: right;
+    font-weight: 500;
+}
+
+
+/* ==========================================================================
+   EPC ROWS
+   ========================================================================== */
+
+.epc-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f0fdf4;
+    border-radius: 999px;
+    padding: 0.5rem 0.6rem 0.5rem 1rem;
+    margin-bottom: 0.55rem;
+    font-size: 0.9rem;
+}
+
+.epc-row span:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 70%;
+}
+
+.epc-chip {
+    min-width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Varianti chip EPC */
+.epc-chip-green  { background: #dcfce7; color: #15803d; }
+.epc-chip-blue   { background: #e5f3ff; color: #0052cc; }
+.epc-chip-yellow { background: #fed7aa; color: #b45309; }
+.epc-chip-purple { background: #f3e8ff; color: #7b3fe4; }
+
+
+/* ==========================================================================
+   SUMMARY
+   ========================================================================== */
+
+.summary-number {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.summary-label {
+    font-size: 0.8rem;
+    color: #8f9bb3;
+}
+
+
+/* ==========================================================================
+   RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+    .event-detail-page .row > [class^="col-"] {
+        margin-bottom: 1rem;
+    }
+
+    .event-info-table td {
+        white-space: normal;
+    }
+}
+
+.event-info-table td:first-child {
+    text-align: left;      /* <--- forzi a sinistra */
+    color: #a1aec3;
+    font-size: 0.9rem;
+  }
+
+  /* ==========================================================================
+   EPC EDITING CONTROLS
+   ========================================================================== */
+
+/* input stile “pill” come nei campi della schermata */
+.epc-input-pill {
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.85rem;
+    padding-inline: 0.9rem;
+  }
+  
+  .epc-input-pill:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.25);
+  }
+  
+  /* bottone “+ Aggiungi EPC” */
+  .epc-add-btn {
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+  }
+  
+  .epc-add-btn:hover {
+    background: #bbf7d0;
+    border-color: #86efac;
+  }
+  
+  /* bottone Annulla (grigio chiaro) */
+  .epc-secondary-btn {
+    border-radius: 999px;
+    padding: 0.35rem 1.1rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    background: #f4f5f7;
+    color: #4b5563;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .epc-secondary-btn:hover {
+    background: #e5e7eb;
+  }
+  
+  /* bottone Salva modifiche (primario verde agricolo) */
+  .epc-primary-btn {
+    border-radius: 999px;
+    padding: 0.35rem 1.2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: #22c55e;
+    color: #ffffff;
+    border: 1px solid #22c55e;
+    box-shadow: 0 6px 14px rgba(34, 197, 94, 0.25);
+  }
+  
+  .epc-primary-btn:hover {
+    background: #16a34a;
+    border-color: #16a34a;
+  }
+  

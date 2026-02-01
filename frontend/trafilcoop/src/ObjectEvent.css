@@ -1,0 +1,127 @@
+.object-event-page {
+  background: #f9fafb;
+}
+
+/* Card principale */
+.epcis-form-card {
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  background: #ffffff;
+}
+
+/* Header icona + titolo */
+.oe-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background: #fef3c7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.oe-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  text-align: left;
+
+}
+
+.oe-subtitle {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* Label */
+.epcis-form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 0.25rem;
+}
+
+/* Input */
+.epcis-form-control-input {
+  border-radius: 0.9rem;
+  border: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+  padding: 0.75rem 1rem;
+}
+
+.epcis-form-control-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 0.12rem rgba(79, 70, 229, 0.18);
+}
+
+/* Select */
+.epcis-form-control-select {
+  border-radius: 0.9rem;
+  border: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.75rem 1rem;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.epcis-form-control-select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 0.12rem rgba(79, 70, 229, 0.18);
+  outline: none;
+}
+
+/* Input‑group EPC come nello screen */
+#fieldEpcList {
+  border-radius: 0.9rem 0 0 0.9rem;
+}
+
+.input-group > .btn {
+  border-radius: 0 0.9rem 0.9rem 0;
+}
+
+/* Bottoni footer */
+.oe-btn-secondary {
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  padding: 0.6rem 1.4rem;
+  font-weight: 500;
+}
+
+.oe-btn-secondary:hover {
+  background: #f3f4f6;
+}
+
+.oe-btn-primary {
+  border-radius: 999px;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.8rem;
+  font-weight: 600;
+}
+
+.oe-btn-primary:hover {
+  background: #111827;
+  color: #ffffff;
+}
+
+/* Badge EPC nella lista (già usata) */
+.badge.rounded-pill.text-bg-light {
+  background: #f3f4f6 !important;
+  color: #111827;
+  padding: 0.4rem 0.75rem;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .epcis-form-card {
+    padding: 1.75rem !important;
+  }
+}

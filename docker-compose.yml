@@ -1,0 +1,34 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    depends_on:
+      - mongo
+    environment:
+      PORT: 3001
+      MONGODB_URI: mongodb+srv://domenicoresta682_db_user:D0menico@trafilcoop.5jvohbf.mongodb.net/?appName=trafilcoop
+      FRONTEND_ORIGIN: http://localhost:5173
+      JWT_ACCESS_SECRET: access-secret
+      JWT_REFRESH_SECRET: refresh-secret
+      ACCESS_TOKEN_EXP: 4m
+      REFRESH_TOKEN_EXP: 15m
+
+  frontend:
+    build: ./frontend/trafilcoop
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_URL: http://localhost:3001
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:

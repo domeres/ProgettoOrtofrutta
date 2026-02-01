@@ -1,0 +1,182 @@
+/* ================================
+   SFONDO PAGINA
+================================ */
+.auth-page {
+  background: #f4f6fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ================================
+   CARD UNIFICATA LOGIN / REGISTER
+================================ */
+.auth-card-clean {
+  width: 600px;
+  background: #ffffff;
+  border-radius: 26px;
+  padding: 48px 50px;
+  box-shadow: 0px 20px 55px rgba(0, 0, 0, 0.09);
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Effetto comparsa */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================================
+   TITOLI E TESTI
+================================ */
+.auth-title {
+  font-size: 2.15rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  color: #6b7280;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+/* ================================
+   LABEL E INPUT
+================================ */
+.auth-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.auth-input {
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid #d8dbe2;
+  background: #fafafa;
+  padding-left: 14px;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.auth-input:focus {
+  border-color: #22c55e;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.17);
+}
+
+/* Per select coerente con input */
+.auth-input select,
+select.auth-input {
+  appearance: none;
+  background-position: right 14px center;
+  background-repeat: no-repeat;
+}
+
+/* ================================
+   BOTTONI
+================================ */
+.btn-primary {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  height: 48px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.15s;
+}
+
+.btn-primary:hover {
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+
+/* ================================
+   LINK LOGIN / REGISTER
+================================ */
+.auth-switch {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.auth-switch a {
+  font-weight: 600;
+  color: #22c55e;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   PASSWORD + ICONA EYE / EYE-OFF
+================================ */
+
+/* Wrapper dell’input solo per password */
+.password-wrapper {
+  position: relative;
+}
+
+/* Aggiungo spazio a destra per l’icona */
+.password-input {
+  padding-right: 48px !important;
+}
+
+/* Bottone che contiene l’icona */
+.eye-button {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Icona vera e propria */
+.eye-icon {
+  font-size: 22px;
+  line-height: 1;
+  color: #9ca3af;
+  transition: color 0.2s ease;
+}
+
+.eye-button:hover .eye-icon {
+  color: #22c55e;
+}
+
+/* ================================
+   RESPONSIVE MOBILE
+================================ */
+@media (max-width: 480px) {
+  .auth-card-clean {
+    width: 100%;
+    padding: 32px 24px;
+    border-radius: 22px;
+  }
+
+  .auth-title {
+    font-size: 1.8rem;
+  }
+}

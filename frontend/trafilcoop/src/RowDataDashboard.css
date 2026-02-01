@@ -1,0 +1,104 @@
+/* CHIP TYPE */
+.epcis-type-chip {
+    border-radius: 999px;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+  }
+  
+  .epcis-type-chip-object {
+    background-color: #e0ecff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+  }
+  
+  .epcis-type-chip-aggregation {
+    background-color: #fed7aa;
+    color: #b45309;
+    border: 1px solid #fdba74;
+  }
+  
+  .epcis-type-chip-transformation {
+    background-color: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+  }
+  
+  /* Cella EPC con indicatore di gruppo (se lo userai) */
+  .epc-cell {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+  
+  .epc-cell::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background-color: transparent;
+  }
+  
+  /* =========================
+     DELETE BUTTON (puoi tenerlo qui o in Dashboard)
+     ========================= */
+  .delete-btn {
+    width: 36px;
+    height: 36px;
+    background: #fee2e2;
+    border: 2px solid #f5baba;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    padding: 0;
+    margin: 0 auto;
+    transition: all 0.15s ease;
+  }
+  
+  .delete-btn:hover {
+    background: #fca5a5;
+    border-color: #f87171;
+    transform: scale(1.12);
+  }
+  
+  td .delete-btn {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+  
+  .epc-list-cell {
+    vertical-align: top;
+    padding: 8px;
+    /* niente max-width per farli vedere tutti */
+    white-space: normal;
+    word-break: break-word;   /* va a capo, ma non tronca */
+  }
+  
+  .epc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    /* niente limite di altezza, niente scroll */
+    max-height: none;
+    overflow-y: visible;
+  }
+  
+  /* Responsive per schermi piccoli */
+  @media (max-width: 768px) {
+    .epc-list-cell {
+      max-width: 150px;
+    }
+    
+    .epc-list {
+      max-height: 80px;
+    }
+  }
+  

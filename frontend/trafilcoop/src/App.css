@@ -1,0 +1,11 @@
+#root {
+  /*max-width: 1280px; larghezza max pagina*/
+  margin: 0 auto;
+  /*padding: 2rem; bordi pagina*/
+  text-align: center;
+}
+
+
+.read-the-docs {
+  color: #888;
+}

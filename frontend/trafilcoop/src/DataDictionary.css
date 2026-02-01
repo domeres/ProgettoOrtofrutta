@@ -1,0 +1,242 @@
+/* =========================================
+   Data Dictionary Page - Dizionario Dati
+   Stilizzato con tema agricolo verde
+   ========================================= */
+
+.epcGuide {
+  background: linear-gradient(135deg, #f0fdf4 0%, #f9fafb 100%);
+  min-height: 100vh;
+  padding: 50px 24px;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Bottone torna alla dashboard */
+.back-to-dashboard-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  border-radius: 999px;
+  border: 2px solid #22c55e;
+  background: white;
+  color: #22c55e;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.1);
+}
+
+.back-to-dashboard-btn:hover {
+  background: #22c55e;
+  color: white;
+  transform: translateX(-4px);
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.25);
+}
+
+.back-to-dashboard-btn:active {
+  transform: translateX(-2px);
+}
+
+/* Container max width per leggibilità */
+.epcGuide > * {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Headings */
+.epcGuide h1 {
+  margin: 0 0 30px 0;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #15803d;
+  text-align: center;
+  position: relative;
+  padding-bottom: 16px;
+}
+
+.epcGuide h1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  border-radius: 2px;
+}
+
+.epcGuide h2 {
+  margin: 40px 0 18px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #15803d;
+  text-align: left;
+  position: relative;
+  padding-left: 16px;
+  border-left: 4px solid #22c55e;
+}
+
+.epcGuide h3 {
+  margin: 28px 0 14px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #16a34a;
+  padding: 10px 0;
+  border-bottom: 2px solid #dcfce7;
+}
+
+/* Paragrafi */
+.epcGuide p {
+  margin: 16px 0;
+  line-height: 1.8;
+  color: #374151;
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Liste */
+.epcGuide ul {
+  margin: 18px 0;
+  padding-left: 28px;
+  line-height: 1.8;
+  color: #374151;
+  font-size: 1rem;
+}
+
+.epcGuide li {
+  margin: 12px 0;
+  position: relative;
+}
+
+.epcGuide li::marker {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+/* Inline code (code inside paragraphs/lists) */
+.epcGuide p code,
+.epcGuide li code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.88em;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: #15803d;
+  font-weight: 600;
+}
+
+/* Code blocks - EPC examples */
+.epcGuide pre {
+  margin: 22px 0;
+  padding: 20px 24px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #e2e8f0;
+  overflow-x: auto;
+  border: 2px solid #22c55e;
+  border-left: 5px solid #22c55e;
+  box-shadow: 0 10px 30px rgba(34, 197, 94, 0.15);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  position: relative;
+}
+
+.epcGuide pre::before {
+  content: "EPC";
+  position: absolute;
+  top: 8px;
+  right: 16px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #22c55e;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.epcGuide pre code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.9rem;
+  white-space: pre;
+  color: #a1e655;
+  font-weight: 500;
+}
+
+/* Links */
+.epcGuide a {
+  color: #22c55e;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  border-bottom: 2px solid transparent;
+}
+
+.epcGuide a:hover {
+  color: #16a34a;
+  border-bottom-color: #22c55e;
+}
+
+/* Strong/bold text styling */
+.epcGuide strong {
+  font-weight: 700;
+  color: #15803d;
+}
+
+/* Sezione dedicata per ogni tipologia EPC */
+.epcGuide h3 + p {
+  background: #f0fdf4;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border-left: 3px solid #22c55e;
+  margin: 12px 0 16px 0;
+  font-style: italic;
+  color: #4b7c52;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .epcGuide {
+    padding: 30px 16px;
+  }
+
+  .epcGuide h1 {
+    font-size: 32px;
+    margin: 0 0 20px 0;
+  }
+
+  .epcGuide h1::after {
+    width: 60px;
+  }
+
+  .epcGuide h2 {
+    font-size: 20px;
+    margin: 32px 0 14px 0;
+  }
+
+  .epcGuide h3 {
+    font-size: 16px;
+    margin: 22px 0 10px 0;
+  }
+
+  .epcGuide p,
+  .epcGuide ul {
+    font-size: 0.95rem;
+  }
+
+  .epcGuide pre {
+    font-size: 0.85rem;
+    padding: 16px 14px;
+    margin: 18px 0;
+  }
+
+  .epcGuide pre::before {
+    font-size: 0.65rem;
+  }
+}
+

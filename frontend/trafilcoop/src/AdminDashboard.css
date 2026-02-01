@@ -1,0 +1,91 @@
+.admin-page {
+  padding: 40px;
+  background-color: #f0fdf4;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+/* Header */
+.admin-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.admin-title {
+  font-size: 1.95rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.admin-subtitle {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Add button */
+.admin-add-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+}
+
+/* Search */
+.search-wrapper {
+  margin-bottom: 22px;
+}
+
+.search-box {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box i {
+  color: #9ca3af;
+}
+
+.search-input {
+  border: none;
+  box-shadow: none !important;
+}
+
+.search-input:focus {
+  outline: none;
+  border: none;
+  box-shadow: none;
+}
+
+/* Table card */
+.admin-table-card {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+}
+
+.admin-table thead tr {
+  background: #dcfce7;
+}
+
+.admin-table th {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.admin-table td {
+  padding: 18px 16px;
+  font-size: 0.9rem;
+}
+
+.action-dots {
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+}
